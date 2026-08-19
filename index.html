@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cassette — AI Mastering for Independent Musicians</title>
+  <meta name="description" content="Upload a rough mix, get a radio-ready master in minutes. Studio-grade AI mastering built for bedroom producers and independent artists.">
+  
+  <!-- Google Fonts: Instrument Serif, Inter, IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- SIGNATURE REEL-TO-REEL TAPE PROGRESS HEADER -->
+  <header class="top-header" id="header">
+    <div class="tape-progress-container" aria-hidden="true">
+      <div class="tape-deck-wrapper">
+        <!-- Left Spool Reel -->
+        <div class="tape-reel left-reel" id="leftReel">
+          <svg viewBox="0 0 40 40" class="reel-svg">
+            <circle cx="20" cy="20" r="18" class="reel-outer" />
+            <circle cx="20" cy="20" r="12" class="reel-tape-left" id="tapeLeftFill" />
+            <circle cx="20" cy="20" r="5" class="reel-hub" />
+            <!-- Reel spokes -->
+            <line x1="20" y1="2" x2="20" y2="38" class="reel-spoke" />
+            <line x1="2" y1="20" x2="38" y2="20" class="reel-spoke" />
+            <line x1="7" y1="7" x2="33" y2="33" class="reel-spoke" />
+            <line x1="7" y1="33" x2="33" y2="7" class="reel-spoke" />
+          </svg>
+        </div>
+
+        <!-- Horizontal Tape Ribbon -->
+        <div class="tape-ribbon-track">
+          <div class="tape-ribbon-progress" id="tapeRibbonProgress"></div>
+          <div class="tape-head-indicator" id="tapeHeadIndicator"></div>
+        </div>
+
+        <!-- Right Spool Reel -->
+        <div class="tape-reel right-reel" id="rightReel">
+          <svg viewBox="0 0 40 40" class="reel-svg">
+            <circle cx="20" cy="20" r="18" class="reel-outer" />
+            <circle cx="20" cy="20" r="5" class="reel-tape-right" id="tapeRightFill" />
+            <circle cx="20" cy="20" r="5" class="reel-hub" />
+            <!-- Reel spokes -->
+            <line x1="20" y1="2" x2="20" y2="38" class="reel-spoke" />
+            <line x1="2" y1="20" x2="38" y2="20" class="reel-spoke" />
+            <line x1="7" y1="7" x2="33" y2="33" class="reel-spoke" />
+            <line x1="7" y1="33" x2="33" y2="7" class="reel-spoke" />
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <nav class="nav-container" aria-label="Main Navigation">
+      <a href="#hero" class="brand-logo" aria-label="Cassette Home">
+        <span class="brand-badge">CS-1</span>
+        <span class="brand-name">CASSETTE</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#sound-test" class="nav-link">Sound Test</a>
+        <a href="#workbench" class="nav-link">Workbench</a>
+        <a href="#matrix" class="nav-link">Loudness Target</a>
+        <a href="#workflow" class="nav-link">Workflow</a>
+        <a href="#specs" class="nav-link">Specifications</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+      </div>
+
+      <a href="#hero" class="btn-primary btn-header">
+        <span>Master your first track</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION: LEFT-ALIGNED ASYMMETRICAL LAYOUT -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <!-- Hero Text Column -->
+        <div class="hero-content">
+          <!-- Equipment Input Eyebrow -->
+          <div class="hero-eyebrow">
+            <span class="mono-label"><span class="indicator-led"></span> INPUT: RAW DEMO → OUTPUT: MASTER</span>
+            <span class="mono-spec">24-BIT / 96KHZ ARCHITECTURE</span>
+          </div>
+
+          <!-- Oversized Instrument Serif Italic Headline -->
+          <h1 class="hero-title">
+            Built for the mix that <em>never made it past your headphones.</em>
+          </h1>
+
+          <p class="hero-subtitle">
+            Studio-grade AI mastering tuned for bedroom producers and independent artists. 
+            Upload your raw mix, get a radio-ready master in minutes — without paying $150/hr for studio time.
+          </p>
+
+          <!-- Single Primary Verb-First CTA & Secondary Action -->
+          <div class="hero-cta-group">
+            <a href="#sound-test" class="btn-primary btn-hero" id="heroCtaBtn">
+              <span>Master your first track</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#sound-test" class="btn-quiet">
+              <span class="play-icon">▶</span> Hear A/B comparison
+            </a>
+          </div>
+
+          <!-- Technical Specs Strip -->
+          <div class="hero-readout-strip">
+            <div class="readout-item">
+              <span class="readout-key">LOUDNSS TARGET</span>
+              <span class="readout-val">-14.0 LUFS</span>
+            </div>
+            <div class="readout-divider"></div>
+            <div class="readout-item">
+              <span class="readout-key">PROCESSING TIME</span>
+              <span class="readout-val">&lt; 180 SEC</span>
+            </div>
+            <div class="readout-divider"></div>
+            <div class="readout-item">
+              <span class="readout-key">ENGINE MODEL</span>
+              <span class="readout-val">TAPE-SAT-v4</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Column: Live Oscilloscope & Audio Waveform Canvas -->
+        <div class="hero-visual">
+          <div class="hardware-frame hero-canvas-card">
+            <div class="panel-header">
+              <div class="screw-head tl"></div>
+              <div class="screw-head tr"></div>
+              <span class="panel-title">MONITOR // REALTIME OSCILLOSCOPE &amp; VU READOUT</span>
+              <span class="panel-status"><span class="blink-dot"></span> IDLE LISTENING</span>
+            </div>
+
+            <!-- Canvas Container -->
+            <div class="canvas-wrapper">
+              <canvas id="heroOscilloscopeCanvas" width="560" height="260" aria-label="Audio Oscilloscope Visualizer"></canvas>
+              
+              <!-- CRT Screen Overlay FX -->
+              <div class="crt-overlay"></div>
+            </div>
+
+            <!-- Hardware VU Meters Readout -->
+            <div class="panel-footer-vu">
+              <div class="vu-meter">
+                <span class="vu-label">L-CHANNEL</span>
+                <div class="vu-bar-track">
+                  <div class="vu-bar-fill teal" id="vuMeterL"></div>
+                </div>
+                <span class="vu-num" id="vuNumL">-14.2 dB</span>
+              </div>
+              <div class="vu-meter">
+                <span class="vu-label">R-CHANNEL</span>
+                <div class="vu-bar-track">
+                  <div class="vu-bar-fill teal" id="vuMeterR"></div>
+                </div>
+                <span class="vu-num" id="vuNumR">-14.0 dB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT IN ACTION: INTERACTIVE A/B HARDWARE COMPARISON PANEL -->
+    <section class="section product-action-section" id="sound-test">
+      <div class="container">
+        <div class="section-header">
+          <div class="mono-eyebrow">A/B SOUND TEST</div>
+          <h2 class="section-title">Hardware-grade dynamic clarity. <em>Listen live.</em></h2>
+          <p class="section-description">
+            Toggle between the unmastered raw demo mix and the Cassette AI master. 
+            Hear how tape saturation, low-end cleanup, and precise RMS limiting lift your track out of the mud.
+          </p>
+        </div>
+
+        <!-- HARDWARE UNIT CONTAINER -->
+        <div class="hardware-rack-unit">
+          <!-- Hardware Rack Ears -->
+          <div class="rack-ear left-ear">
+            <div class="rack-hole"></div>
+            <div class="rack-hole"></div>
+          </div>
+          
+          <div class="rack-main-panel">
+            <div class="panel-header">
+              <div class="screw-head tl"></div>
+              <div class="screw-head tr"></div>
+              <div class="hardware-badge">MODEL CS-1 MASTERING PROCESSOR</div>
+              <div class="power-status">
+                <span class="power-led on"></span> POWER: ENGAGED
+              </div>
+            </div>
+
+            <!-- Waveform Comparison Display -->
+            <div class="ab-waveform-display">
+              <!-- Raw Mix Track Display -->
+              <div class="waveform-channel raw-channel" id="rawWaveformChannel">
+                <div class="channel-info">
+                  <span class="channel-tag tag-raw">A: ROUGH MIX</span>
+                  <span class="channel-meta">Peak: -6.2 dBFS | Dynamics: Muddy | LUFS: -21.4</span>
+                </div>
+                <div class="waveform-visual-container">
+                  <canvas id="rawWaveformCanvas" width="800" height="70"></canvas>
+                </div>
+              </div>
+
+              <!-- Cassette Mastered Track Display -->
+              <div class="waveform-channel master-channel" id="masterWaveformChannel">
+                <div class="channel-info">
+                  <span class="channel-tag tag-master">B: CASSETTE MASTERED</span>
+                  <span class="channel-meta">Peak: -0.1 dBFS | Dynamics: Glued &amp; Punchy | LUFS: -14.0</span>
+                </div>
+                <div class="waveform-visual-container">
+                  <canvas id="masterWaveformCanvas" width="800" height="70"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Audio Controls & Crossfader Bar -->
+            <div class="ab-control-deck">
+              <!-- Play / Pause Audio Synthesizer -->
+              <button class="btn-hardware-play" id="playAudioBtn" aria-label="Play Sound Test Track">
+                <span class="play-symbol">▶</span>
+                <span class="btn-text">PLAY TEST TRACK</span>
+              </button>
+
+              <!-- A/B Selector Mode Buttons -->
+              <div class="ab-selector-group" role="group" aria-label="Audio A/B Switch">
+                <button class="ab-btn active-raw" id="selectRawBtn" aria-pressed="true">
+                  <span>A: ROUGH MIX</span>
+                </button>
+                <button class="ab-btn" id="selectMasterBtn" aria-pressed="false">
+                  <span>B: CASSETTE MASTER</span>
+                </button>
+              </div>
+
+              <!-- Crossfader Slider -->
+              <div class="crossfader-container">
+                <label for="crossfader" class="mono-label">CROSSFADER</label>
+                <input type="range" id="crossfader" min="0" max="100" value="100" class="hardware-slider" aria-label="A/B Crossfader Slider">
+                <div class="crossfader-labels">
+                  <span>100% RAW</span>
+                  <span id="crossfaderValueReadout">100% MASTERED</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hardware Parameter Dials & Metrics -->
+            <div class="hardware-dials-grid">
+              <div class="dial-card">
+                <div class="dial-graphic" aria-hidden="true">
+                  <div class="dial-ring"></div>
+                  <div class="dial-indicator" style="transform: rotate(45deg);"></div>
+                </div>
+                <span class="dial-name">TAPE SATURATION</span>
+                <span class="dial-value">+2.8 dB</span>
+              </div>
+              <div class="dial-card">
+                <div class="dial-graphic" aria-hidden="true">
+                  <div class="dial-ring"></div>
+                  <div class="dial-indicator" style="transform: rotate(80deg);"></div>
+                </div>
+                <span class="dial-name">LOW-END TIGHTNESS</span>
+                <span class="dial-value">60 Hz CUT</span>
+              </div>
+              <div class="dial-card">
+                <div class="dial-graphic" aria-hidden="true">
+                  <div class="dial-ring"></div>
+                  <div class="dial-indicator" style="transform: rotate(60deg);"></div>
+                </div>
+                <span class="dial-name">STEREO GLUE</span>
+                <span class="dial-value">WIDE 128%</span>
+              </div>
+              <div class="dial-card">
+                <div class="dial-graphic" aria-hidden="true">
+                  <div class="dial-ring"></div>
+                  <div class="dial-indicator" style="transform: rotate(95deg);"></div>
+                </div>
+                <span class="dial-name">CEILING LIMITER</span>
+                <span class="dial-value">-0.1 dBFS</span>
+              </div>
+            </div>
+
+            <div class="panel-footer">
+              <div class="screw-head bl"></div>
+              <div class="screw-head br"></div>
+              <span class="footer-note">AUDIO GENERATED LIVE VIA WEB AUDIO SYNTHESIZER ENGINE</span>
+            </div>
+          </div>
+
+          <div class="rack-ear right-ear">
+            <div class="rack-hole"></div>
+            <div class="rack-hole"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE STUDIO WORKBENCH: LIVE AUDIO FILE DSP ENGINE & VISUALIZERS -->
+    <section class="section workbench-section" id="workbench">
+      <div class="container">
+        <div class="section-header">
+          <div class="mono-eyebrow"><span class="indicator-led"></span> HARDWARE STUDIO WORKBENCH</div>
+          <h2 class="section-title">Upload &amp; Master your own audio. <em>Real-time DSP.</em></h2>
+          <p class="section-description">
+            Drag &amp; drop your unmastered track (WAV, MP3, FLAC), choose reference acoustic profiles, adjust hardware tape drive &amp; stereo width parameters in real-time, and print a studio-grade master.
+          </p>
+        </div>
+
+        <!-- GENRE REFERENCE PRESET SELECTOR TOOLBAR -->
+        <div class="presets-toolbar-card">
+          <span class="preset-label"><span class="icon">🎛️</span> REFERENCE PROFILES:</span>
+          <div class="preset-buttons">
+            <button class="btn-preset active" data-preset="synthwave">
+              <span>SYNTHWAVE PUNCH</span>
+            </button>
+            <button class="btn-preset" data-preset="indie">
+              <span>INDIE ROCK GLUE</span>
+            </button>
+            <button class="btn-preset" data-preset="lofi">
+              <span>LO-FI TAPE WARMTH</span>
+            </button>
+            <button class="btn-preset" data-preset="club">
+              <span>ELECTRONIC CLUB BANGER</span>
+            </button>
+            <button class="btn-preset" data-preset="acoustic">
+              <span>ACOUSTIC POLISH</span>
+            </button>
+            <button class="btn-preset" data-preset="hiphop">
+              <span>HIP-HOP LOW END</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- MAIN WORKBENCH CHASSIS -->
+        <div class="hardware-rack-unit workbench-rack">
+          <div class="rack-ear left-ear">
+            <div class="rack-hole"></div>
+            <div class="rack-hole"></div>
+            <div class="rack-hole"></div>
+          </div>
+
+          <div class="rack-main-panel">
+            <div class="panel-header">
+              <div class="screw-head tl"></div>
+              <div class="screw-head tr"></div>
+              <div class="hardware-badge">CASSETTE CS-2026 // NEURAL WORKSTATION</div>
+              <div class="workbench-status" id="wbStatusBadge">
+                <span class="blink-dot"></span> <span id="wbStatusText">READY // AWAITING AUDIO SOURCE</span>
+              </div>
+            </div>
+
+            <!-- WORKBENCH GRID LAYOUT -->
+            <div class="workbench-grid">
+              
+              <!-- LEFT COLUMN: AUDIO FILE DROPZONE & REAL-TIME DSP DIALS -->
+              <div class="workbench-left-col">
+                
+                <!-- FILE UPLOAD DROPZONE -->
+                <div class="dropzone-box" id="wbDropzone">
+                  <input type="file" id="audioFileInput" accept="audio/*" class="file-input-hidden">
+                  <div class="dropzone-content" id="dropzoneContent">
+                    <div class="upload-icon-ring">
+                      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    </div>
+                    <div class="dropzone-text">
+                      <span class="primary-text">Drag &amp; drop audio file here</span>
+                      <span class="secondary-text">or click to browse your computer (.WAV, .MP3, .FLAC, .OGG)</span>
+                    </div>
+                  </div>
+                  <div class="dropzone-actions">
+                    <button type="button" class="btn-dropzone-action" id="loadSampleBtn">
+                      <span>⚡ Load Studio Demo Track</span>
+                    </button>
+                    <button type="button" class="btn-dropzone-action quiet" id="useMicBtn">
+                      <span>🎙️ Live Mic Input</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- ACTIVE TRACK INFO BAR -->
+                <div class="active-track-bar" id="activeTrackBar">
+                  <div class="track-status-dot"></div>
+                  <div class="track-meta-info">
+                    <span class="track-name" id="wbTrackName">Studio_Master_Demo_24bit.wav</span>
+                    <span class="track-specs" id="wbTrackSpecs">44.1 kHz • 24-bit PCM • Stereo</span>
+                  </div>
+                  <button class="btn-track-remove" id="removeTrackBtn" title="Unload track">✕</button>
+                </div>
+
+                <!-- AUDIO TRANSPORT PLAYER CONTROLS -->
+                <div class="transport-deck">
+                  <button class="btn-transport play" id="wbPlayBtn" aria-label="Play or Pause Track">
+                    <span class="transport-icon" id="wbPlayIcon">▶</span>
+                    <span id="wbPlayText">PLAY SOURCE</span>
+                  </button>
+
+                  <button class="btn-transport stop-btn" id="wbStopBtn" aria-label="Stop Track Playback">
+                    <span class="stop-symbol">◼</span>
+                    <span>STOP</span>
+                  </button>
+
+                  <button class="btn-transport quiet" id="wbBypassBtn" aria-label="Bypass Mastering Engine">
+                    <span class="indicator-dot green" id="wbBypassDot"></span>
+                    <span id="wbBypassText">DSP: ENGAGED</span>
+                  </button>
+
+                  <button class="btn-transport quiet" id="wbLoopBtn" aria-label="Toggle Audio Loop">
+                    <span class="loop-icon">🔁</span>
+                    <span>LOOP</span>
+                  </button>
+
+                  <div class="time-readout">
+                    <span id="wbCurrentTime">00:00</span> / <span id="wbTotalTime">00:00</span>
+                  </div>
+                </div>
+
+                <!-- HARDWARE REAL-TIME DSP PARAMETER DIALS -->
+                <div class="dsp-dials-chassis">
+                  <div class="dsp-dials-title">
+                    <span>ANALOG DSP SIGNAL PATH CONTROLS</span>
+                    <span class="mono-badge">24-BIT / 96KHZ OVERFLOW</span>
+                  </div>
+
+                  <div class="dsp-dials-grid">
+                    <!-- Saturation Drive -->
+                    <div class="dsp-dial-control">
+                      <div class="control-label-wrap">
+                        <label for="wbTapeDrive">TAPE SATURATION</label>
+                        <span class="dial-val-readout" id="tapeDriveVal">+3.5 dB</span>
+                      </div>
+                      <input type="range" id="wbTapeDrive" min="0" max="10" step="0.1" value="3.5" class="hardware-slider">
+                      <span class="dial-sub-text">Harmonic warmth &amp; tape glue</span>
+                    </div>
+
+                    <!-- Low-End Sub Cut -->
+                    <div class="dsp-dial-control">
+                      <div class="control-label-wrap">
+                        <label for="wbSubCut">LOW-END SUB CUT</label>
+                        <span class="dial-val-readout" id="subCutVal">45 Hz</span>
+                      </div>
+                      <input type="range" id="wbSubCut" min="20" max="100" step="1" value="45" class="hardware-slider">
+                      <span class="dial-sub-text">Sub-rumble highpass filter</span>
+                    </div>
+
+                    <!-- High-End Air -->
+                    <div class="dsp-dial-control">
+                      <div class="control-label-wrap">
+                        <label for="wbAirBoost">HIGH-END AIR</label>
+                        <span class="dial-val-readout" id="airBoostVal">+2.2 dB</span>
+                      </div>
+                      <input type="range" id="wbAirBoost" min="0" max="6" step="0.1" value="2.2" class="hardware-slider">
+                      <span class="dial-sub-text">12kHz silky high shelf</span>
+                    </div>
+
+                    <!-- Stereo Width -->
+                    <div class="dsp-dial-control">
+                      <div class="control-label-wrap">
+                        <label for="wbStereoWidth">STEREO EXPANSION</label>
+                        <span class="dial-val-readout" id="stereoWidthVal">130%</span>
+                      </div>
+                      <input type="range" id="wbStereoWidth" min="80" max="170" step="1" value="130" class="hardware-slider">
+                      <span class="dial-sub-text">Mid-side stereo image width</span>
+                    </div>
+                  </div>
+
+                  <!-- TARGET LIMITER & CEILING SELECTOR -->
+                  <div class="limiter-select-row">
+                    <div class="limiter-label-col">
+                      <span class="mono-label">PEAK LIMITER &amp; LUFS TARGET:</span>
+                      <span class="dial-sub-text">Smart inter-sample peak protection</span>
+                    </div>
+                    <select id="wbTargetLimit" class="hardware-select">
+                      <option value="-14.0" selected>Spotify / YouTube (-14.0 LUFS Target)</option>
+                      <option value="-16.0">Apple Music / Dolby (-16.0 LUFS Target)</option>
+                      <option value="-9.0">Club / DJ Master (-9.0 LUFS Target)</option>
+                      <option value="-11.0">Soundcloud Banger (-11.0 LUFS Target)</option>
+                    </select>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- RIGHT COLUMN: REAL-TIME CRT VISUALIZERS (31-BAND FFT & VECTORSCOPE) -->
+              <div class="workbench-right-col">
+                
+                <!-- CRT SCREEN 1: 31-BAND REALTIME FFT SPECTRUM ANALYZER -->
+                <div class="hardware-frame visualizer-card">
+                  <div class="panel-header compact">
+                    <span class="panel-title">FFT SPECTRUM ANALYZER (20Hz - 20kHz)</span>
+                    <span class="panel-status"><span class="blink-dot"></span> REALTIME FFT</span>
+                  </div>
+                  <div class="canvas-wrapper spectrum-wrapper">
+                    <canvas id="fftSpectrumCanvas" width="520" height="180" aria-label="31-Band FFT Audio Frequency Spectrum"></canvas>
+                    <div class="crt-overlay"></div>
+                  </div>
+                  <div class="spectrum-freq-axis">
+                    <span>20Hz</span>
+                    <span>100Hz</span>
+                    <span>500Hz</span>
+                    <span>2kHz</span>
+                    <span>8kHz</span>
+                    <span>20kHz</span>
+                  </div>
+                </div>
+
+                <!-- CRT SCREEN 2: STEREO VECTORSCOPE & GONIOMETER -->
+                <div class="hardware-frame visualizer-card">
+                  <div class="panel-header compact">
+                    <span class="panel-title">STEREO GONIOMETER &amp; PHASE VECTORSCOPE</span>
+                    <span class="panel-status"><span class="blink-dot"></span> L/R PHASE CORRELATION</span>
+                  </div>
+                  <div class="goniometer-layout">
+                    <div class="canvas-wrapper gonio-wrapper">
+                      <canvas id="goniometerCanvas" width="220" height="160" aria-label="Stereo Goniometer Lissajous Phase Display"></canvas>
+                      <div class="crt-overlay"></div>
+                    </div>
+
+                    <!-- REALTIME LOUDNESS & DYNAMICS READOUTS -->
+                    <div class="gonio-readout-panel">
+                      <div class="gonio-stat">
+                        <span class="stat-lbl">INTEGRATED LUFS</span>
+                        <span class="stat-val teal" id="readoutLufs">-14.1 LUFS</span>
+                      </div>
+                      <div class="gonio-stat">
+                        <span class="stat-lbl">PEAK HEADROOM</span>
+                        <span class="stat-val brass" id="readoutPeak">-0.1 dBFS</span>
+                      </div>
+                      <div class="gonio-stat">
+                        <span class="stat-lbl">PHASE CORRELATION</span>
+                        <span class="stat-val" id="readoutPhase">+0.88 (STEREO SAFE)</span>
+                      </div>
+                      <div class="gonio-stat">
+                        <span class="stat-lbl">DYNAMIC RANGE</span>
+                        <span class="stat-val teal" id="readoutDr">DR 10 (PUNCHY)</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- MULTI-STEM STUDIO PREVIEW MIXER (4 STEMS) -->
+                <div class="stems-mixer-card">
+                  <div class="stems-header">
+                    <span class="stems-title">MULTI-STEM MASTERING BALANCER</span>
+                    <span class="mono-badge">4-STEM DESTRUCTIVE PREVIEW</span>
+                  </div>
+                  <div class="stems-grid">
+                    <!-- Stem 1: Drums -->
+                    <div class="stem-strip" data-stem="drums">
+                      <span class="stem-name">DRUMS</span>
+                      <input type="range" class="stem-slider" min="0" max="120" value="100" data-stem="drums" aria-label="Drums Stem Level">
+                      <div class="stem-buttons">
+                        <button class="stem-btn mute-btn" data-stem="drums">M</button>
+                        <button class="stem-btn solo-btn" data-stem="drums">S</button>
+                      </div>
+                    </div>
+                    <!-- Stem 2: Bass -->
+                    <div class="stem-strip" data-stem="bass">
+                      <span class="stem-name">BASS</span>
+                      <input type="range" class="stem-slider" min="0" max="120" value="100" data-stem="bass" aria-label="Bass Stem Level">
+                      <div class="stem-buttons">
+                        <button class="stem-btn mute-btn" data-stem="bass">M</button>
+                        <button class="stem-btn solo-btn" data-stem="bass">S</button>
+                      </div>
+                    </div>
+                    <!-- Stem 3: Vocals -->
+                    <div class="stem-strip" data-stem="vocals">
+                      <span class="stem-name">VOCALS</span>
+                      <input type="range" class="stem-slider" min="0" max="120" value="100" data-stem="vocals" aria-label="Vocals Stem Level">
+                      <div class="stem-buttons">
+                        <button class="stem-btn mute-btn" data-stem="vocals">M</button>
+                        <button class="stem-btn solo-btn" data-stem="vocals">S</button>
+                      </div>
+                    </div>
+                    <!-- Stem 4: Synths -->
+                    <div class="stem-strip" data-stem="synths">
+                      <span class="stem-name">SYNTHS</span>
+                      <input type="range" class="stem-slider" min="0" max="120" value="100" data-stem="synths" aria-label="Synths Stem Level">
+                      <div class="stem-buttons">
+                        <button class="stem-btn mute-btn" data-stem="synths">M</button>
+                        <button class="stem-btn solo-btn" data-stem="synths">S</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- WORKBENCH ACTION FOOTER (RENDER WAV & DIAGNOSTIC REPORT) -->
+            <div class="workbench-action-footer">
+              <div class="action-footer-left">
+                <button type="button" class="btn-primary btn-render-wav" id="wbRenderWavBtn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  <span>MASTER &amp; EXPORT 24-BIT WAV</span>
+                </button>
+
+                <button type="button" class="btn-quiet" id="wbDiagnosticReportBtn">
+                  <span>📊 AI Diagnostic Master Report</span>
+                </button>
+              </div>
+
+              <div class="action-footer-right">
+                <span class="render-hint-text">OfflineAudioContext DSP • 100% Client-Side Private</span>
+              </div>
+            </div>
+
+            <div class="panel-footer">
+              <div class="screw-head bl"></div>
+              <div class="screw-head br"></div>
+              <span class="footer-note">CASSETTE CS-2026 DIGITAL SIGNAL PROCESSOR // WEBAUDIO v2.4</span>
+            </div>
+          </div>
+
+          <div class="rack-ear right-ear">
+            <div class="rack-hole"></div>
+            <div class="rack-hole"></div>
+            <div class="rack-hole"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKFLOW SECTION: 3 HONEST SEQUENTIAL STEPS -->
+    <section class="section workflow-section" id="workflow">
+      <div class="container">
+        <div class="section-header">
+          <div class="mono-eyebrow">THE WORKFLOW</div>
+          <h2 class="section-title">From rough bounce to streaming platforms. <em>3 minutes.</em></h2>
+        </div>
+
+        <div class="workflow-steps-grid">
+          <!-- Step 1 -->
+          <div class="step-card">
+            <div class="step-header">
+              <span class="step-mono">INPUT // 01</span>
+              <div class="step-icon-badge">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+              </div>
+            </div>
+            <h3 class="step-title">Upload your raw bounce</h3>
+            <p class="step-desc">
+              Drop your unmastered 24-bit WAV, FLAC, or high-bitrate MP3 straight from your DAW (Ableton, Logic, FL Studio, Pro Tools). Leave 3 to 6 dB of headroom.
+            </p>
+            <div class="step-foot-tag">ACCEPTED: WAV, AIFF, FLAC, MP3</div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="step-card">
+            <div class="step-header">
+              <span class="step-mono">PROCESS // 02</span>
+              <div class="step-icon-badge">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+            </div>
+            <h3 class="step-title">AI acoustic analysis &amp; tape print</h3>
+            <p class="step-desc">
+              Our neural audio model profiles frequency balance, dynamic range, and stereo width against genre references. It applies warm tape saturation and transparent peak limiting.
+            </p>
+            <div class="step-foot-tag">TAPE ENGINE: VINTAGE ANALOG MODEL</div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="step-card">
+            <div class="step-header">
+              <span class="step-mono">OUTPUT // 03</span>
+              <div class="step-icon-badge">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </div>
+            </div>
+            <h3 class="step-title">Download radio-ready master</h3>
+            <p class="step-desc">
+              Preview your track instantly, compare loudness targets for Spotify (-14 LUFS) or Apple Music, and download uncompressed 24-bit/96kHz WAV files ready for release.
+            </p>
+            <div class="step-foot-tag">EXPORT: 24-BIT WAV &amp; 320K MP3</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HARDWARE SPECIFICATIONS & CORE FEATURES -->
+    <section class="section specs-section" id="specs">
+      <div class="container">
+        <div class="section-header">
+          <div class="mono-eyebrow">HARDWARE ARCHITECTURE</div>
+          <h2 class="section-title">Built like analog gear. <em>Powered by machine learning.</em></h2>
+        </div>
+
+        <div class="specs-grid">
+          <!-- Spec 1 -->
+          <div class="spec-card">
+            <div class="spec-code">SPEC-01 // HARMONIC SATURATION</div>
+            <h3 class="spec-card-title">Magnetic Tape Warmth</h3>
+            <p class="spec-card-body">
+              Models odd and even harmonics of 1/2-inch studio magnetic tape decks. Softens digital harshness in high frequencies while adding weight to your low-end.
+            </p>
+            <div class="spec-status"><span class="dot teal"></span> ACTIVE MODEL</div>
+          </div>
+
+          <!-- Spec 2 -->
+          <div class="spec-card">
+            <div class="spec-code">SPEC-02 // DYNAMIC HEADROOM</div>
+            <h3 class="spec-card-title">Smart Ceiling Limiting</h3>
+            <p class="spec-card-body">
+              Prevents inter-sample peaks and distortion on streaming transcoders. Maintains transient punch on kick drums and vocal attacks without harsh clipping.
+            </p>
+            <div class="spec-status"><span class="dot brass"></span> TARGET: -14.0 LUFS</div>
+          </div>
+
+          <!-- Spec 3 -->
+          <div class="spec-card">
+            <div class="spec-code">SPEC-03 // ACOUSTIC PROFILE MATCH</div>
+            <h3 class="spec-card-title">Genre Reference Target</h3>
+            <p class="spec-card-body">
+              Target profiles calibrated from thousands of top-tier indie, electronic, hip-hop, and rock masters. Automatically corrects muddy mids and harsh sibilance.
+            </p>
+            <div class="spec-status"><span class="dot teal"></span> MULTI-GENRE DATABASE</div>
+          </div>
+
+          <!-- Spec 4 -->
+          <div class="spec-card">
+            <div class="spec-code">SPEC-04 // METADATA &amp; FORMATS</div>
+            <h3 class="spec-card-title">Broadcast Tagging</h3>
+            <p class="spec-card-body">
+              Includes embedded ID3 v2.4 tags, ISRC code injection ready for distribution platforms like DistroKid, TuneCore, and CD Baby.
+            </p>
+            <div class="spec-status"><span class="dot brass"></span> EMBEDDED METADATA</div>
+          </div>
+        </div>
+      </div>
+    <!-- STREAMING PLATFORM LOUDNESS TARGET & PENALTY MATRIX -->
+    <section class="section loudness-matrix-section" id="matrix">
+      <div class="container">
+        <div class="section-header">
+          <div class="mono-eyebrow"><span class="dot brass"></span> STREAMING LOUDNESS TARGET MATRIX</div>
+          <h2 class="section-title">Streaming Platform Penalties. <em>Know your LUFS.</em></h2>
+          <p class="section-description">
+            Each major platform turns down loud tracks automatically to prevent ear fatigue. Adjust the slider to see exact dB gain offsets applied by Spotify, Apple Music, YouTube, and Tidal.
+          </p>
+        </div>
+
+        <div class="hardware-rack-unit matrix-unit">
+          <div class="matrix-header-controls">
+            <div class="matrix-slider-group">
+              <label for="matrixLufsSlider" class="mono-label">SELECT YOUR MASTER LOUDNESS:</label>
+              <input type="range" id="matrixLufsSlider" min="-20" max="-6" step="0.5" value="-14.0" class="hardware-slider">
+              <span class="matrix-lufs-display" id="matrixLufsReadout">-14.0 LUFS</span>
+            </div>
+            <div class="matrix-preset-pills">
+              <button class="pill-btn active" data-lufs="-14.0">Spotify (-14 LUFS)</button>
+              <button class="pill-btn" data-lufs="-16.0">Apple (-16 LUFS)</button>
+              <button class="pill-btn" data-lufs="-9.0">Club Master (-9 LUFS)</button>
+            </div>
+          </div>
+
+          <!-- MATRIX COMPARISON TABLE -->
+          <div class="table-responsive">
+            <table class="matrix-table">
+              <thead>
+                <tr>
+                  <th>PLATFORM</th>
+                  <th>TARGET LUFS</th>
+                  <th>GAIN OFFSET (PENALTY)</th>
+                  <th>PEAK CEILING</th>
+                  <th>NORMALIZATION BEHAVIOR</th>
+                  <th>STATUS</th>
+                </tr>
+              </thead>
+              <tbody id="matrixTableBody">
+                <!-- Populated dynamically by JS -->
+                <tr>
+                  <td><span class="platform-badge spotify">SPOTIFY</span></td>
+                  <td>-14.0 LUFS</td>
+                  <td><span class="penalty-tag neutral">0.0 dB (Optimal)</span></td>
+                  <td>-1.0 dBFS</td>
+                  <td>ITU-R BS.1770 loudness normalization</td>
+                  <td><span class="status-tag green">✓ PERFECT MATCH</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HONEST ARTIST PRICING -->
+    <section class="section pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <div class="mono-eyebrow">HONEST PRICING</div>
+          <h2 class="section-title">No studio hourly rates. <em>Simple, transparent pricing.</em></h2>
+          <p class="section-description">
+            No subscriptions hidden behind phone calls. Pay per track or get unlimited masters for your active album cycle.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Pricing Card 1: Single Track -->
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <span class="plan-mono">TIER // 01</span>
+              <h3 class="plan-title">Single Track</h3>
+              <div class="plan-price">
+                <span class="currency">$</span><span class="amount">9</span>
+                <span class="period">/ track</span>
+              </div>
+              <p class="plan-tagline">Perfect for a single release or debut demo.</p>
+            </div>
+
+            <ul class="plan-features">
+              <li><span class="check-icon">✓</span> 1 High-res 24-bit master</li>
+              <li><span class="check-icon">✓</span> Unlimited master revisions</li>
+              <li><span class="check-icon">✓</span> Spotify &amp; Apple Music targets</li>
+              <li><span class="check-icon">✓</span> 3-minute turnaround</li>
+            </ul>
+
+            <a href="#hero" class="btn-primary btn-plan">
+              <span>Master one track</span>
+            </a>
+          </div>
+
+          <!-- Pricing Card 2: Artist Pass (POPULAR / HIGHLIGHTED) -->
+          <div class="pricing-card highlighted-plan">
+            <div class="plan-badge">RECOMMENDED FOR PRODUCERS</div>
+            <div class="pricing-header">
+              <span class="plan-mono">TIER // 02</span>
+              <h3 class="plan-title">Artist Pass</h3>
+              <div class="plan-price">
+                <span class="currency">$</span><span class="amount">19</span>
+                <span class="period">/ month</span>
+              </div>
+              <p class="plan-tagline">Unlimited masters for independent artists &amp; beatmakers.</p>
+            </div>
+
+            <ul class="plan-features">
+              <li><span class="check-icon">✓</span> <strong>Unlimited masters</strong> every month</li>
+              <li><span class="check-icon">✓</span> 24-bit WAV, FLAC &amp; MP3 exports</li>
+              <li><span class="check-icon">✓</span> Custom tape saturation dials</li>
+              <li><span class="check-icon">✓</span> Priority rendering queue</li>
+              <li><span class="check-icon">✓</span> Cancel anytime with one click</li>
+            </ul>
+
+            <a href="#hero" class="btn-primary btn-plan btn-plan-highlight">
+              <span>Master your first track</span>
+            </a>
+          </div>
+
+          <!-- Pricing Card 3: Studio Pass -->
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <span class="plan-mono">TIER // 03</span>
+              <h3 class="plan-title">Studio Pass</h3>
+              <div class="plan-price">
+                <span class="currency">$</span><span class="amount">49</span>
+                <span class="period">/ month</span>
+              </div>
+              <p class="plan-tagline">For audio engineers &amp; small production studios.</p>
+            </div>
+
+            <ul class="plan-features">
+              <li><span class="check-icon">✓</span> Everything in Artist Pass</li>
+              <li><span class="check-icon">✓</span> Multi-stem mastering processing</li>
+              <li><span class="check-icon">✓</span> Batch zip upload (up to 20 tracks)</li>
+              <li><span class="check-icon">✓</span> Commercial license &amp; ISCR coding</li>
+            </ul>
+
+            <a href="#hero" class="btn-primary btn-plan">
+              <span>Master your first track</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CALL TO ACTION STRIP -->
+    <section class="section final-cta-section">
+      <div class="container">
+        <div class="hardware-frame final-cta-card">
+          <div class="panel-header">
+            <div class="screw-head tl"></div>
+            <div class="screw-head tr"></div>
+            <span class="panel-title">CASSETTE AUDIO SYSTEMS // READY STATUS</span>
+          </div>
+
+          <div class="final-cta-content">
+            <h2 class="final-title">Stop leaving your tracks unfinished.</h2>
+            <p class="final-sub">
+              Your songs deserve to be heard at full clarity on headphones, car speakers, and club sound systems.
+            </p>
+            <div class="cta-action-wrap">
+              <a href="#hero" class="btn-primary btn-hero">
+                <span>Master your first track</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="panel-footer">
+            <div class="screw-head bl"></div>
+            <div class="screw-head br"></div>
+            <span class="footer-note">NO CREDIT CARD REQUIRED FOR FIRST PREVIEW</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <div class="footer-brand">CASSETTE</div>
+        <p class="footer-tagline">AI Mastering Hardware &amp; Neural Audio Processing for Bedroom Producers.</p>
+        <div class="footer-serial">SERIAL NO: CS-2026-AI-MASTERING-UNIT</div>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-heading">NAVIGATION</div>
+        <a href="#hero" class="footer-link">Home</a>
+        <a href="#sound-test" class="footer-link">Sound Test</a>
+        <a href="#workflow" class="footer-link">Workflow</a>
+        <a href="#specs" class="footer-link">Specs</a>
+        <a href="#pricing" class="footer-link">Pricing</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-heading">SPECS &amp; TECH</div>
+        <span class="footer-text">Target: -14 LUFS</span>
+        <span class="footer-text">Resolution: 24-bit / 96kHz</span>
+        <span class="footer-text">Latency: &lt; 3 mins</span>
+        <span class="footer-text">Format: WAV, FLAC, MP3</span>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-heading">TAPE MONITOR</div>
+        <div class="footer-status-box">
+          <span class="status-indicator-dot"></span>
+          <span class="status-label">REEL SYSTEM: ACTIVE</span>
+          <div class="status-readout" id="footerTapeReadout">TAPE POS: 0.0%</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Cassette Audio Systems Inc. Crafted for independent music creators.</p>
+    </div>
+  </footer>
+
+  <!-- AI DIAGNOSTIC MASTER REPORT MODAL -->
+  <div class="modal-backdrop" id="diagnosticModal" aria-hidden="true" role="dialog" aria-labelledby="modalReportTitle">
+    <div class="modal-card hardware-frame">
+      <div class="panel-header">
+        <div class="screw-head tl"></div>
+        <div class="screw-head tr"></div>
+        <span class="panel-title" id="modalReportTitle">CASSETTE AI MASTER // DIAGNOSTIC CERTIFICATE</span>
+        <button class="modal-close-btn" id="closeModalBtn" aria-label="Close Report Modal">✕</button>
+      </div>
+
+      <div class="modal-body-scroll">
+        <!-- Certificate Header -->
+        <div class="report-cert-header">
+          <div class="cert-stamp">
+            <span class="stamp-icon">🛡️</span>
+            <span class="stamp-text">AUDIO GRADE A+</span>
+          </div>
+          <div class="cert-title-block">
+            <h3 class="cert-track-name" id="modalTrackTitle">Studio_Master_Demo_24bit.wav</h3>
+            <span class="cert-timestamp" id="modalTimestamp">TIMESTAMP: 2026-08-19 • CS-ENGINE v4.2</span>
+          </div>
+        </div>
+
+        <!-- Metric Cards Row -->
+        <div class="report-metrics-grid">
+          <div class="metric-box">
+            <span class="m-label">INTEGRATED LOUDNESS</span>
+            <span class="m-val" id="modalLufs">-14.0 LUFS</span>
+            <span class="m-sub">Target Match: 100%</span>
+          </div>
+          <div class="metric-box">
+            <span class="m-label">TRUE PEAK HEADROOM</span>
+            <span class="m-val" id="modalPeak">-0.1 dBFS</span>
+            <span class="m-sub">Clip Protection: Active</span>
+          </div>
+          <div class="metric-box">
+            <span class="m-label">DYNAMIC RANGE (DR)</span>
+            <span class="m-val" id="modalDr">DR 10</span>
+            <span class="m-sub">Radio Punch &amp; Dynamics</span>
+          </div>
+          <div class="metric-box">
+            <span class="m-label">STEREO CORRELATION</span>
+            <span class="m-val" id="modalPhase">+0.88</span>
+            <span class="m-sub">Phase Safe / Mono Safe</span>
+          </div>
+        </div>
+
+        <!-- Frequency Spectrum Analysis Summary -->
+        <div class="report-section-block">
+          <h4 class="report-block-title">ACOUSTIC FREQUENCY SPECTRUM BALANCE</h4>
+          <div class="freq-balance-bars">
+            <div class="freq-bar-item">
+              <span class="bar-lbl">SUB (20 - 60Hz)</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 78%;"></div></div>
+              <span class="bar-val">Controlled (-1.2 dB)</span>
+            </div>
+            <div class="freq-bar-item">
+              <span class="bar-lbl">LOW-MID (250 - 500Hz)</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 65%;"></div></div>
+              <span class="bar-val">Mud Cleaned (-2.4 dB)</span>
+            </div>
+            <div class="freq-bar-item">
+              <span class="bar-lbl">PRESENCE (2 - 5kHz)</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 82%;"></div></div>
+              <span class="bar-val">Vocal Focus (+1.5 dB)</span>
+            </div>
+            <div class="freq-bar-item">
+              <span class="bar-lbl">AIR (10 - 20kHz)</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 88%;"></div></div>
+              <span class="bar-val">Silky Tape Air (+2.2 dB)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ISRC Metadata Injection Tag Builder -->
+        <div class="report-section-block">
+          <h4 class="report-block-title">METADATA &amp; ISRC CODE INJECTION</h4>
+          <div class="isrc-form-grid">
+            <div class="input-field">
+              <label for="metaArtist">ARTIST NAME</label>
+              <input type="text" id="metaArtist" value="Independent Artist" class="hardware-text-input">
+            </div>
+            <div class="input-field">
+              <label for="metaTitle">SONG TITLE</label>
+              <input type="text" id="metaTitle" value="Mastered Single" class="hardware-text-input">
+            </div>
+            <div class="input-field">
+              <label for="metaIsrc">ISRC CODE</label>
+              <input type="text" id="metaIsrc" value="US-CS1-26-00142" class="hardware-text-input">
+            </div>
+            <div class="input-field">
+              <label for="metaGenre">GENRE TAG</label>
+              <input type="text" id="metaGenre" value="Indie Pop / Synthwave" class="hardware-text-input">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Action Buttons -->
+      <div class="modal-footer">
+        <button type="button" class="btn-primary" id="printReportBtn">
+          <span>🖨️ Print / Export PDF Certificate</span>
+        </button>
+        <button type="button" class="btn-quiet" id="copyLogBtn">
+          <span>📋 Copy Diagnostic Text Log</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
